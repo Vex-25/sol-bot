@@ -43,3 +43,4 @@ time_utc,action,symbol,price,detail,rsi
 2026-12-04T23:57:34.453998+00:00,SELL,SOL/USD,57.466,stop-loss 5% (entry 64.56),14.5
 2026-12-05T07:01:46.657426+00:00,BUY,SOL/USD,57.45,"RSI < 45, spent $1880.85 (20% of cash)",32.8
 2026-12-05T16:22:03.324865+00:00,SELL,SOL/USD,54.139,stop-loss 5% (entry 57.54),28.9
+2026-12-08T01:20:55.282022+00:00,BUY,SOL/USD,59.14,"RSI < 45, spent $1857.51 (20% of cash)",35.2
